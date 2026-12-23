@@ -308,6 +308,7 @@ tbody tr:hover { background: #fff9ec; }
     height: 140px;
   }
 }
+
 @media (max-width: 560px) {
   .container { width: min(100% - 28px, 1100px); }
   .menu-toggle { display: block; }
@@ -330,6 +331,50 @@ tbody tr:hover { background: #fff9ec; }
   .footer .container { flex-wrap: wrap; }
   .page-intro { padding: 45px 0 25px; }
 }
+
+/* ONLY BIO-DATA RESPONSIVENESS FIX */
+@media screen and (max-width: 768px) {
+
+  .bio-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    width: 100%;
+  }
+
+  .bio-sidebar {
+    position: static;
+    width: 100%;
+    padding: 25px 20px;
+  }
+
+  .bio-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .bio-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .details div {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+
+  .details dd {
+    overflow-wrap: anywhere;
+  }
+
+  .page-intro {
+    padding: 40px 0 25px;
+  }
+
+  .page-intro h1 {
+    font-size: 2.8rem;
+  }
+}
+
 @media print {
   body { background: white; }
   .site-header, .footer, .print-row { display: none !important; }
